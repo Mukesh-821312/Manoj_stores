@@ -1,0 +1,248 @@
+:root {
+    --primary: #1a2a6c; /* Elegant Navy */
+    --accent: #f1c40f;  /* Gold */
+    --text: #2c3e50;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--text);
+}
+
+/* --- Nav --- */
+nav {
+    background: var(--primary);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: var(--accent);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+.brand-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* Space between logo and text */
+}
+
+.nav-logo {
+    height: 45px; /* Adjust size as needed */
+    width: auto;
+}
+
+.logo-text {
+    color: var(--accent);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* --- Hero --- */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(26, 42, 108, 0.8), rgba(26, 42, 108, 0.8)), 
+                url('https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.btn {
+    background: var(--accent);
+    color: var(--primary);
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(241, 196, 15, 0.4);
+}
+
+/* --- Sections --- */
+.section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section h2::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background: var(--accent);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--bg-light);
+    padding: 40px 20px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.card i {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+/* --- Brands --- */
+.brands-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.brand-item {
+    background: var(--white);
+    padding: 15px 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+/* --- Gallery --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    background: var(--primary);
+    color: var(--white);
+    max-width: 100%;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+    color: white;
+}
+
+/* --- Footer --- */
+footer {
+    background: #111;
+    color: #888;
+    padding: 30px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+footer {
+    background: #111;
+    color: #888;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logo {
+    height: 60px; /* Slightly larger in footer */
+    width: auto;
+    filter: brightness(0.8); /* Dims it slightly to match footer aesthetic */
+}
+
+/* Responsive fix for small screens */
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 1.1rem;
+    }
+    .nav-logo {
+        height: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h2 { font-size: 2rem; }
+}
